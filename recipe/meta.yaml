@@ -3,7 +3,7 @@
 
 package:
   name: r-badger
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 24d35c81f8780da5106b9aa083abf4cb982a3458247345daa646a08a0f18a19f
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
